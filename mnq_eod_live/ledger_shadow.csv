@@ -9,3 +9,4 @@ date,strategy,side,entry_bar,exit_bar,exit_reason,paper_pnl_usd
 2026-12-10,ORBR,SHORT,55,198,T,447.03
 2026-12-14,ORBR,SHORT,155,180,T,444.78
 2026-12-15,ORBR,SHORT,30,385,X,426.6
+2026-12-16,ORBR,SHORT,60,99,T,373.6

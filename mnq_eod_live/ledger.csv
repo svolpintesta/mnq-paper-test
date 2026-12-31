@@ -39,3 +39,4 @@ date,strategy,side,entry_bar,exit_bar,exit_reason,paper_pnl_usd
 2026-12-22,Gap,SHORT,5,385,X,-114.9
 2026-12-23,ORB,LONG,45,385,X,320.1
 2026-12-28,ORB,LONG,45,385,X,152.1
+2026-12-30,NR7,SHORT,65,292,T,575.17
